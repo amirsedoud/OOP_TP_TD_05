@@ -12,6 +12,15 @@ OOP_project/
 ├── OOP_TP_TD_05.pdf                  # Original assignment sheet
 ├── README.md
 ├── .gitignore
+├── docs/
+│   └── screenshots/                  # Execution screenshots used in this README
+│       ├── calculator.png
+│       ├── snake-start.png
+│       ├── snake-running.png
+│       ├── school-login.png
+│       ├── school-students.png
+│       ├── school-teachers.png
+│       └── school-grades.png
 └── src/
     ├── Calculator.java               # Exercise 1 (Swing): themed calculator
     ├── SnakeGame.java                # Exercise 2 (Swing): Snake game
@@ -46,6 +55,10 @@ A desktop calculator with a custom dark theme, animated buttons and a history pa
 - Event handling: `ActionListener`, `KeyStroke`/`InputMap`/`ActionMap`
 - Custom painting and animation with `Graphics2D` and `javax.swing.Timer`
 - Encapsulation and separation between calculator logic and UI
+
+### Screenshot
+
+![Calculator after performing calculations, with the history panel populated](docs/screenshots/calculator.png)
 
 ### Build and run
 
@@ -91,6 +104,12 @@ A complete Snake game rendered with `Graphics2D` and driven by a Swing `Timer`.
 - Custom rendering with `Graphics2D`
 - `JFrame` / `JPanel` organization
 - Top-level/encapsulated helper classes (`GamePanel`, `Sound`)
+
+### Screenshots
+
+| Start screen | Gameplay |
+| --- | --- |
+| ![Snake start screen with instructions](docs/screenshots/snake-start.png) | ![Snake gameplay with score 10, food and the snake on the board](docs/screenshots/snake-running.png) |
 
 ### Build and run
 
@@ -144,6 +163,14 @@ sidebar navigation, forms and `TableView` lists.
 - `ObservableList` and observable bindings
 - MVC-like separation: model classes (`Student`, `Teacher`, `Grade`) and view builders
 - Event handling with lambdas and method references
+
+### Screenshots
+
+| Login | Student Management |
+| --- | --- |
+| ![Login screen with admin credentials entered](docs/screenshots/school-login.png) | ![Student management view with the registration form and student table](docs/screenshots/school-students.png) |
+| **Teacher Management** | **Grade Management** |
+| ![Teacher management view with the teacher form and table](docs/screenshots/school-teachers.png) | ![Grade management view with the grade form, score and remark columns](docs/screenshots/school-grades.png) |
 
 ### JavaFX setup
 
